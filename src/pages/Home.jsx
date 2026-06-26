@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 function Home() {
   return (
     <div id="home" className="select-none">
+
       {/* Hero Section */}
       <section className="bg-white py-[90px]">
         <div className="w-[90%] max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-[50px]">
@@ -55,30 +56,39 @@ function Home() {
             <p className="text-[#666]">Choose causes that inspire you and create meaningful change.</p>
           </div>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-5">
-            <div className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300">
+            <Link to="/opportunities" className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300 block">
               🌱
               <h3 className="mt-[15px] text-[1rem] font-bold text-brand-dark">Environment</h3>
-            </div>
-            <div className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300">
+            </Link>
+            <Link to="/opportunities" className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300 block">
               📚
               <h3 className="mt-[15px] text-[1rem] font-bold text-brand-dark">Education</h3>
-            </div>
-            <div className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300">
+            </Link>
+            <Link to="/opportunities" className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300 block">
               ❤️
               <h3 className="mt-[15px] text-[1rem] font-bold text-brand-dark">Health</h3>
-            </div>
-            <div className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300">
+            </Link>
+            <Link to="/opportunities" className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300 block">
               👩
               <h3 className="mt-[15px] text-[1rem] font-bold text-brand-dark">Women Empowerment</h3>
-            </div>
-            <div className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300">
+            </Link>
+            <Link to="/opportunities" className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300 block">
               🐾
               <h3 className="mt-[15px] text-[1rem] font-bold text-brand-dark">Animal Welfare</h3>
-            </div>
-            <div className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300">
+            </Link>
+            <Link to="/opportunities" className="bg-white p-[30px] rounded-brand text-center text-[2rem] shadow-brand hover:-translate-y-[5px] transition-all duration-300 block">
               🤝
               <h3 className="mt-[15px] text-[1rem] font-bold text-brand-dark">Community Service</h3>
-            </div>
+            </Link>
+          </div>
+          {/* CTA Button */}
+          <div className="text-center mt-[40px]">
+            <Link
+              to="/opportunities"
+              className="px-7 py-3 bg-brand-dark text-white rounded-[10px] font-semibold hover:bg-brand-brown transition-colors duration-200 inline-block"
+            >
+              Explore All Opportunities →
+            </Link>
           </div>
         </div>
       </section>
@@ -112,10 +122,19 @@ function Home() {
               <p className="text-[#555] text-[0.95rem] leading-relaxed">Connect with organizations, mentors, and volunteers.</p>
             </div>
           </div>
+          {/* CTA Button */}
+          <div className="text-center mt-[40px]">
+            <Link
+              to="/about"
+              className="px-7 py-3 border-2 border-brand-dark text-brand-dark rounded-[10px] font-semibold hover:bg-brand-dark hover:text-white transition-colors duration-200 inline-block"
+            >
+              Learn More About Us →
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* Volunteer Categories Section (Opportunities) */}
+      {/* Volunteer Categories Section */}
       <section className="bg-brand-dark py-[90px]" id="opportunities">
         <div className="w-[90%] max-w-[1200px] mx-auto">
           <div className="text-center mb-[50px]">
@@ -123,36 +142,24 @@ function Home() {
             <p className="text-[#c6ac8f]">Opportunities for both technical and non-technical volunteers.</p>
           </div>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5 items-stretch">
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Technology
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Education
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Creative
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Marketing
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Events
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Community Service
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Content Writing
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Photography & Media
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Disaster Relief
-            </div>
-            <div className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300 cursor-pointer">
-              Food Distribution
-            </div>
+            {['Technology', 'Education', 'Creative', 'Marketing', 'Events', 'Community Service', 'Content Writing', 'Photography & Media', 'Disaster Relief', 'Food Distribution'].map((cat) => (
+              <Link
+                key={cat}
+                to="/opportunities"
+                className="bg-white rounded-brand min-h-[140px] h-[140px] flex justify-center items-center text-center p-5 font-semibold text-base text-brand-dark shadow-brand hover:bg-brand-accent hover:-translate-y-[5px] transition-all duration-300"
+              >
+                {cat}
+              </Link>
+            ))}
+          </div>
+          {/* CTA Button */}
+          <div className="text-center mt-[40px]">
+            <Link
+              to="/opportunities"
+              className="px-7 py-3 bg-brand-accent text-brand-black rounded-[10px] font-semibold hover:bg-brand-brown hover:text-white transition-colors duration-200 inline-block"
+            >
+              View All Categories ›
+            </Link>
           </div>
         </div>
       </section>
@@ -164,36 +171,29 @@ function Home() {
             <h2 className="text-[2.3rem] font-bold text-brand-dark">How It Works</h2>
           </div>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-5">
-            <div className="text-center bg-white p-[30px] rounded-brand shadow-brand">
-              <span className="w-12 h-12 bg-brand-dark text-white flex justify-center items-center mx-auto rounded-full font-bold mb-[15px] text-lg">
-                1
-              </span>
-              <h3 className="font-bold text-brand-dark text-base">Create Account</h3>
-            </div>
-            <div className="text-center bg-white p-[30px] rounded-brand shadow-brand">
-              <span className="w-12 h-12 bg-brand-dark text-white flex justify-center items-center mx-auto rounded-full font-bold mb-[15px] text-lg">
-                2
-              </span>
-              <h3 className="font-bold text-brand-dark text-base">Select Interests</h3>
-            </div>
-            <div className="text-center bg-white p-[30px] rounded-brand shadow-brand">
-              <span className="w-12 h-12 bg-brand-dark text-white flex justify-center items-center mx-auto rounded-full font-bold mb-[15px] text-lg">
-                3
-              </span>
-              <h3 className="font-bold text-brand-dark text-base">Discover Opportunities</h3>
-            </div>
-            <div className="text-center bg-white p-[30px] rounded-brand shadow-brand">
-              <span className="w-12 h-12 bg-brand-dark text-white flex justify-center items-center mx-auto rounded-full font-bold mb-[15px] text-lg">
-                4
-              </span>
-              <h3 className="font-bold text-brand-dark text-base">Apply</h3>
-            </div>
-            <div className="text-center bg-white p-[30px] rounded-brand shadow-brand">
-              <span className="w-12 h-12 bg-brand-dark text-white flex justify-center items-center mx-auto rounded-full font-bold mb-[15px] text-lg">
-                5
-              </span>
-              <h3 className="font-bold text-brand-dark text-base">Create Impact</h3>
-            </div>
+            {[
+              { step: 1, label: 'Create Account' },
+              { step: 2, label: 'Select Interests' },
+              { step: 3, label: 'Discover Opportunities' },
+              { step: 4, label: 'Apply' },
+              { step: 5, label: 'Create Impact' },
+            ].map(({ step, label }) => (
+              <div key={step} className="text-center bg-white p-[30px] rounded-brand shadow-brand">
+                <span className="w-12 h-12 bg-brand-dark text-white flex justify-center items-center mx-auto rounded-full font-bold mb-[15px] text-lg">
+                  {step}
+                </span>
+                <h3 className="font-bold text-brand-dark text-base">{label}</h3>
+              </div>
+            ))}
+          </div>
+          {/* CTA Button */}
+          <div className="text-center mt-[40px]">
+            <Link
+              to="/register"
+              className="px-7 py-3 bg-brand-dark text-white rounded-[10px] font-semibold hover:bg-brand-brown transition-colors duration-200 inline-block"
+            >
+              Get Started Today →
+            </Link>
           </div>
         </div>
       </section>
@@ -220,13 +220,14 @@ function Home() {
         </div>
       </section>
 
-      {/* Testimonials Section (Organizations anchor target) */}
+      {/* Success Stories / Testimonials */}
       <section className="py-[90px]" id="organizations">
         <div className="w-[90%] max-w-[1200px] mx-auto">
-          <div className="text-center mb-[50px]">
+          <div className="text-center mb-[15px]">
             <h2 className="text-[2.3rem] font-bold text-brand-dark">Success Stories</h2>
+            <p className="text-[#666] mt-2">Hear directly from our volunteers and partner organizations.</p>
           </div>
-          <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-25">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6 mt-10">
             <div className="bg-white p-[30px] rounded-brand shadow-brand flex flex-col justify-between">
               <p className="italic mb-5 text-gray-700 leading-relaxed text-sm md:text-base">
                 "ImpactBridge helped me find an NGO where I taught underprivileged
@@ -258,8 +259,18 @@ function Home() {
               </div>
             </div>
           </div>
+          {/* CTA Button */}
+          <div className="text-center mt-[40px]">
+            <Link
+              to="/organizations"
+              className="px-7 py-3 bg-brand-dark text-white rounded-[10px] font-semibold hover:bg-brand-brown transition-colors duration-200 inline-block"
+            >
+              Meet Our Organizations →
+            </Link>
+          </div>
         </div>
       </section>
+
     </div>
   );
 }

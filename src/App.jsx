@@ -5,6 +5,11 @@ import Footer from './components/Footer';
 import Home from './pages/Home';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import Opportunities from './pages/Opportunities';
+import Organizations from './pages/Organizations';
+import About from './pages/About';
+import Contact from './pages/Contact';
+import Dashboard from './pages/Dashboard';
 
 // Scroll to top on page navigation
 function ScrollToTop() {
@@ -30,6 +35,11 @@ function MainLayout() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/opportunities" element={<Opportunities />} />
+          <Route path="/organizations" element={<Organizations />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/dashboard" element={<Dashboard />} />
         </Routes>
       </div>
       {!isAuthPage && <Footer />}
